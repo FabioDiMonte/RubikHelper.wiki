@@ -29,15 +29,15 @@
 
 | Front | Up | Right |
 | --- | --- | --- |
-| ![Front](readme/small/face-f.png) | ![Up](readme/small/face-u.png) | ![Right](readme/small/face-r.png) |
+| ![Front](images/cube/small/face-f.png) | ![Up](images/cube/small/face-u.png) | ![Right](images/cube/small/face-r.png) |
 
 | Back | Down | Left |
 | --- | --- | --- |
-|![Back](readme/small/face-b.png) | ![Down](readme/small/face-d.png) | ![Left](readme/small/face-l.png) |
+|![Back](images/cube/small/face-b.png) | ![Down](images/cube/small/face-d.png) | ![Left](images/cube/small/face-l.png) |
 
 | Median | Equator | Standing |
 | --- | --- | --- |
-| ![Median](readme/small/slice-m.png) | ![Equator](readme/small/slice-e.png) | ![Standing](readme/small/slice-s.png) |
+| ![Median](images/cube/small/slice-m.png) | ![Equator](images/cube/small/slice-e.png) | ![Standing](images/cube/small/slice-s.png) |
 
 ### Pieces
 - centers (1 color), edges (2 colors), corners (3 colors)  
@@ -53,7 +53,7 @@ however `LUF` should be oriented counterclockwise and `FLU` should be oriented c
 
 | Centers | Edges | Corners |
 | --- | --- | --- |
-| ![Centers](readme/small/centers.png) | ![Edges](readme/small/edges.png) | ![Corners](readme/small/corners.png) |
+| ![Centers](images/cube/small/centers.png) | ![Edges](images/cube/small/edges.png) | ![Corners](images/cube/small/corners.png) |
 
 ### Moves
 - there are many ways to write down a sequence of moves (or _pattern_), but the most commonly used is the ["Singmaster notation"](http://en.wikipedia.org/wiki/Rubik%27s_Cube#Move_notation)
@@ -97,7 +97,7 @@ Please note that RubikHelper threats lower case letters as upper case (face rota
 - this way is possible to memorize the full sequence of pieces in order to solve the whole cube
 - convention wants to have the cube facing the red face on position `F` and the yellow one on position `U` (so  `L`=blue, `R`=green, `B`=orange, `D`=white)
 
-![Cube colors](readme/small/cube-colors.png)
+![Cube colors](images/cube/small/cube-colors.png)
 
 ### How M2R2 works (basis)
 - all permutation patterns for edges and corners of `L` and `R` faces are composed this way:  
@@ -140,8 +140,8 @@ if `URF` is the second one (and so `R` is rotated), execute the opposite pattern
 
 | pieces | name | RH | SM |
 | --- | --- | --- | --- |
-| ![Orient 2 edges](readme/tiny/o2e.png) | `O2U` | `(M'U)3 U (MU)3 U` | `M'U M'U M'U2 MU MU MU2` |
-| ![Orient 4 edges](readme/tiny/o4e.png) | `O4E` | `(M'U)4 (MU)4` | `M'U M'U M'U M'U MU MU MU MU` |
+| ![Orient 2 edges](images/cube/tiny/o2e.png) | `O2U` | `(M'U)3 U (MU)3 U` | `M'U M'U M'U2 MU MU MU2` |
+| ![Orient 4 edges](images/cube/tiny/o4e.png) | `O4E` | `(M'U)4 (MU)4` | `M'U M'U M'U M'U MU MU MU MU` |
 
 ### Corners orientation
 (4 patterns)
@@ -163,14 +163,14 @@ Notes:
 #### 2 corner orientation
 | pieces | name | RH | SM |
 | --- | --- | --- | --- |
-| ![2 Corners Orientation](readme/tiny/corner-UFL.png) | `CW2` (_clockwise_) | `(U'RU) R' (U'RU)` | `U'RU R' U'RU` |
-| ![2 Corners Orientation](readme/tiny/corner-UFL.png) | `CC2` (_counterclockwise_) | `([CW2])i` | `U'R'U R U'R'U` |
+| ![2 Corners Orientation](images/cube/tiny/corner-UFL.png) | `CW2` (_clockwise_) | `(U'RU) R' (U'RU)` | `U'RU R' U'RU` |
+| ![2 Corners Orientation](images/cube/tiny/corner-UFL.png) | `CC2` (_counterclockwise_) | `([CW2])i` | `U'R'U R U'R'U` |
 
 #### 3 corners orientation
 | pieces | name | RH | SM |
 | --- | --- | --- | --- |
-| ![3 Corners Orientation](readme/tiny/corner-UFL.png) | `CW3` (_clockwise_) | `((UR)' UR)2` | `U'R' UR U'R' UR` |
-| ![3 Corners Orientation](readme/tiny/corner-UFL.png) | `CC3` (_counterclockwise_) | `([CW3])i` | `R'U' RU R'U' RU` |
+| ![3 Corners Orientation](images/cube/tiny/corner-UFL.png) | `CW3` (_clockwise_) | `((UR)' UR)2` | `U'R' UR U'R' UR` |
+| ![3 Corners Orientation](images/cube/tiny/corner-UFL.png) | `CC3` (_counterclockwise_) | `([CW3])i` | `R'U' RU R'U' RU` |
 
 ## Permute pieces
 
@@ -182,20 +182,20 @@ Note: all patterns for `R` face have the first `U` move clockwise
 
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Edge UR](readme/tiny/edge-UR.png) | `UR` | `(R'U RU')` | `[UR] M2 ([UR])i` | `R'URU'  M2  UR'U'R` |
-| ![Edge FR](readme/tiny/edge-FR.png) | `FR` | `(U R U')` | `[FR] M2 ([FR])i` | `URU'    M2  UR'U'` |
-| ![Edge DR](readme/tiny/edge-DR.png) | `DR` | `(U R2 U')` | `[DR] M2 ([DR])i` | `UR2U'   M2  UR2U'` |
-| ![Edge BR](readme/tiny/edge-BR.png) | `BR` | `([FR])i` | `[BR] M2 ([BR])i` | `UR'U'   M2  URU'` |
+| ![Edge UR](images/cube/tiny/edge-UR.png) | `UR` | `(R'U RU')` | `[UR] M2 ([UR])i` | `R'URU'  M2  UR'U'R` |
+| ![Edge FR](images/cube/tiny/edge-FR.png) | `FR` | `(U R U')` | `[FR] M2 ([FR])i` | `URU'    M2  UR'U'` |
+| ![Edge DR](images/cube/tiny/edge-DR.png) | `DR` | `(U R2 U')` | `[DR] M2 ([DR])i` | `UR2U'   M2  UR2U'` |
+| ![Edge BR](images/cube/tiny/edge-BR.png) | `BR` | `([FR])i` | `[BR] M2 ([BR])i` | `UR'U'   M2  URU'` |
 
 #### L face edges permutation
 Note: all patterns for `L` face have the first `U` move counterclockwise
 
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Edge UL](readme/tiny/edge-UL.png) | `UL` | `([UR])m` | `[UL] M2 ([UL])i` | `LU'L'U  M2  U'LUL'` |
-| ![Edge FL](readme/tiny/edge-FL.png) | `FL` | `([FR])m` | `[FL] M2 ([FL])i` | `U'L'U   M2  U'LU` |
-| ![Edge DL](readme/tiny/edge-DL.png) | `DL` | `([DR])m` | `[DL] M2 ([DL])i` | `U'L2U   M2  U'L2U` |
-| ![Edge BL](readme/tiny/edge-BL.png) | `BL` | `([BR])m` | `[BL] M2 ([BL])i` | `U'LU    M2  U'L'U` |
+| ![Edge UL](images/cube/tiny/edge-UL.png) | `UL` | `([UR])m` | `[UL] M2 ([UL])i` | `LU'L'U  M2  U'LUL'` |
+| ![Edge FL](images/cube/tiny/edge-FL.png) | `FL` | `([FR])m` | `[FL] M2 ([FL])i` | `U'L'U   M2  U'LU` |
+| ![Edge DL](images/cube/tiny/edge-DL.png) | `DL` | `([DR])m` | `[DL] M2 ([DL])i` | `U'L2U   M2  U'L2U` |
+| ![Edge BL](images/cube/tiny/edge-BL.png) | `BL` | `([BR])m` | `[BL] M2 ([BL])i` | `U'LU    M2  U'L'U` |
 
 #### M-edges permutation
 Notes:
@@ -206,13 +206,13 @@ Notes:
 
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Edge DF](readme/tiny/edge-DF.png) | `DF` (_buffer_) | – | – | – |
-| ![Edge UB](readme/tiny/edge-UB.png) | `UB` | – | `[UB] M2 ([UB])i` | `M2` |
+| ![Edge DF](images/cube/tiny/edge-DF.png) | `DF` (_buffer_) | – | – | – |
+| ![Edge UB](images/cube/tiny/edge-UB.png) | `UB` | – | `[UB] M2 ([UB])i` | `M2` |
 
 | piece | name | RH | SM |
 | --- | --- | --- | --- |
-| ![Edge UF](readme/tiny/edge-UF.png) | `UF` | `(U2M')2` | `U2M' U2M'` |
-| ![Edge DB](readme/tiny/edge-DB.png) | `DB` | `([UF])i` | `MU2 MU2` |
+| ![Edge UF](images/cube/tiny/edge-UF.png) | `UF` | `(U2M')2` | `U2M' U2M'` |
+| ![Edge DB](images/cube/tiny/edge-DB.png) | `DB` | `([UF])i` | `MU2 MU2` |
 
 ### Corners permutation
 (6 patterns)
@@ -225,13 +225,13 @@ Notes:
 
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Corner DFR](readme/tiny/corner-DFR.png) | `DFR` (_buffer_) | – | – | – |
-| ![Corner UBR](readme/tiny/corner-UBR.png) | `UBR` | – | `[UBR] R2 ([UBR])i` | `R2` |
+| ![Corner DFR](images/cube/tiny/corner-DFR.png) | `DFR` (_buffer_) | – | – | – |
+| ![Corner UBR](images/cube/tiny/corner-UBR.png) | `UBR` | – | `[UBR] R2 ([UBR])i` | `R2` |
 
 | piece | name | RH | SM |
 | --- | --- | --- | --- |
-| ![Corner URF](readme/tiny/corner-URF.png) | `URF` | `U'R (F'RM'U) R2 (F'RM'U)i RU R2` | `U'R F'rU R2 U'r'F RU R2` |
-| ![Corner DRB](readme/tiny/corner-DRB.png) | `DRB` | `([URF])i` | `R2 U'R' F'rU R2 U'r'F R'U` |
+| ![Corner URF](images/cube/tiny/corner-URF.png) | `URF` | `U'R (F'RM'U) R2 (F'RM'U)i RU R2` | `U'R F'rU R2 U'r'F RU R2` |
+| ![Corner DRB](images/cube/tiny/corner-DRB.png) | `DRB` | `([URF])i` | `R2 U'R' F'rU R2 U'r'F R'U` |
 
 #### L face corners permutation
 Notes for `DBL` and `UFL` patterns:
@@ -240,10 +240,10 @@ Notes for `DBL` and `UFL` patterns:
 
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Corner DLF](readme/tiny/corner-DLF.png) | `DLF` | `[DL]` | `[DLF] R2 ([DLF])i` | `U'L2U          R2  U'L2U` |
-| ![Corner ULB](readme/tiny/corner-ULB.png) | `ULB` | `(LU)' (LU)` | `[ULB] R2 ([ULB])i` | `L'U'LU         R2  U'L'UL` |
-| ![Corner UFL](readme/tiny/corner-UFL.png) | `UFL` | `L [FL] [ULB]` | `[UFL] R2 ([UFL])i` | `L U'L'U L'U'LU  R2  U'L'UL U'LU L'` |
-| ![Corner DBL](readme/tiny/corner-DBL.png) | `DBL` | `[DLF] [ULB]` | `[DBL] R2 ([DBL])i` | `U'L2U  L'U'LU  R2  U'L'UL U'L2U` |
+| ![Corner DLF](images/cube/tiny/corner-DLF.png) | `DLF` | `[DL]` | `[DLF] R2 ([DLF])i` | `U'L2U          R2  U'L2U` |
+| ![Corner ULB](images/cube/tiny/corner-ULB.png) | `ULB` | `(LU)' (LU)` | `[ULB] R2 ([ULB])i` | `L'U'LU         R2  U'L'UL` |
+| ![Corner UFL](images/cube/tiny/corner-UFL.png) | `UFL` | `L [FL] [ULB]` | `[UFL] R2 ([UFL])i` | `L U'L'U L'U'LU  R2  U'L'UL U'LU L'` |
+| ![Corner DBL](images/cube/tiny/corner-DBL.png) | `DBL` | `[DLF] [ULB]` | `[DBL] R2 ([DBL])i` | `U'L2U  L'U'LU  R2  U'L'UL U'L2U` |
 
 ## Orient and Permute Pieces
 
@@ -253,18 +253,18 @@ Notes for `DBL` and `UFL` patterns:
 #### R face edges orientation and permutation
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Edge UR](readme/tiny/edge-UR.png) | `RU` | `x' ([BR])'` | `[RU] M2 ([RU])i` | `x U'RU    M2  U'R'U  x'` |
-| ![Edge FR](readme/tiny/edge-FR.png) | `RF` | `x' ([DR])'` | `[RF] M2 ([RF])i` | `x U'R2U   M2  U'R2U  x'` |
-| ![Edge DR](readme/tiny/edge-DR.png) | `RD` | `x' ([FR])'` | `[RD] M2 ([RD])i` | `x U'R'U   M2  U'RU   x'` |
-| ![Edge BR](readme/tiny/edge-BR.png) | `RB` | `x' ([UR])'` | `[RB] M2 ([RB])i` | `x RU'R'U  M2  U'RUR' x'` |
+| ![Edge UR](images/cube/tiny/edge-UR.png) | `RU` | `x' ([BR])'` | `[RU] M2 ([RU])i` | `x U'RU    M2  U'R'U  x'` |
+| ![Edge FR](images/cube/tiny/edge-FR.png) | `RF` | `x' ([DR])'` | `[RF] M2 ([RF])i` | `x U'R2U   M2  U'R2U  x'` |
+| ![Edge DR](images/cube/tiny/edge-DR.png) | `RD` | `x' ([FR])'` | `[RD] M2 ([RD])i` | `x U'R'U   M2  U'RU   x'` |
+| ![Edge BR](images/cube/tiny/edge-BR.png) | `RB` | `x' ([UR])'` | `[RB] M2 ([RB])i` | `x RU'R'U  M2  U'RUR' x'` |
 
 #### L face edges orientation and permutation
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Edge UL](readme/tiny/edge-UL.png) | `LU` | `x' (([BR])')m` | `[LU] M2 ([LU])i` | `x UL'U'   M2  ULU'   x'` |
-| ![Edge FL](readme/tiny/edge-FL.png) | `LF` | `x' (([DR])')m` | `[LF] M2 ([LF])i` | `x UL2U'   M2  UL2U'  x'` |
-| ![Edge DL](readme/tiny/edge-DL.png) | `LD` | `x' (([FR])')m` | `[LD] M2 ([LD])i` | `x ULU'    M2  UL'U'  x'` |
-| ![Edge BL](readme/tiny/edge-BL.png) | `LB` | `x' (([UR])')m` | `[LB] M2 ([LB])i` | `x L'ULU'  M2  UL'U'L x'` |
+| ![Edge UL](images/cube/tiny/edge-UL.png) | `LU` | `x' (([BR])')m` | `[LU] M2 ([LU])i` | `x UL'U'   M2  ULU'   x'` |
+| ![Edge FL](images/cube/tiny/edge-FL.png) | `LF` | `x' (([DR])')m` | `[LF] M2 ([LF])i` | `x UL2U'   M2  UL2U'  x'` |
+| ![Edge DL](images/cube/tiny/edge-DL.png) | `LD` | `x' (([FR])')m` | `[LD] M2 ([LD])i` | `x ULU'    M2  UL'U'  x'` |
+| ![Edge BL](images/cube/tiny/edge-BL.png) | `LB` | `x' (([UR])')m` | `[LB] M2 ([LB])i` | `x L'ULU'  M2  UL'U'L x'` |
 
 ### Corners orientation and permutation
 (14 patterns: 2 new patterns for every corner but the buffer)
@@ -274,29 +274,29 @@ Note: patterns for pieces `URF` and `DRB` don't have the usual format `Setup / R
 
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Corner DFR](readme/tiny/corner-DFR.png) | `RDF` (_buffer_) | – | – | – |
-| ![Corner DFR](readme/tiny/corner-DFR.png) | `FRD` (_buffer_) | – | – | – |
-| ![Corner UBR](readme/tiny/corner-UBR.png) | `BRU` | `[LBU] L [LBU]` | `[BRU] R2 ([BRU])i` | `U'L' UL U'L' U  R2  U' LU L'U' LU` |
-| ![Corner UBR](readme/tiny/corner-UBR.png) | `RUB` | `([BRU])i` | `[RUB] R2 ([RUB])i` | `U' LU L'U' LU   R2  U'L' UL U'L' U` |
+| ![Corner DFR](images/cube/tiny/corner-DFR.png) | `RDF` (_buffer_) | – | – | – |
+| ![Corner DFR](images/cube/tiny/corner-DFR.png) | `FRD` (_buffer_) | – | – | – |
+| ![Corner UBR](images/cube/tiny/corner-UBR.png) | `BRU` | `[LBU] L [LBU]` | `[BRU] R2 ([BRU])i` | `U'L' UL U'L' U  R2  U' LU L'U' LU` |
+| ![Corner UBR](images/cube/tiny/corner-UBR.png) | `RUB` | `([BRU])i` | `[RUB] R2 ([RUB])i` | `U' LU L'U' LU   R2  U'L' UL U'L' U` |
 
 | piece | name | RH | SM |
 | --- | --- | --- | --- |
-| ![Corner URF](readme/tiny/corner-URF.png) | `RFU` | `(F'R) (UR2U') R' (FR) (UR2U') R` | `F'RU R2 U'R'F RU R2 U'R` |
-| ![Corner URF](readme/tiny/corner-URF.png) | `FUR` | `R2 U' RM'x L2M2 (ULU') R' (UL'U') L'R'U` | `R2 U'R M' x L2M2 ULU' R' UL'U'L' R' U` |
-| ![Corner DRB](readme/tiny/corner-DRB.png) | `RBD` | `R'U R2 (URF)' (RU R2 (RU)i) F` | `R'U R2 U'R'F' RU R2 U'R'F` |
-| ![Corner DRB](readme/tiny/corner-DRB.png) | `BDR` | `RUR' D (L2x2) U'RU (L2x2) U'D'R` | `RUR' D L2 x2 U'RU L2 x2 U' D' R` |
+| ![Corner URF](images/cube/tiny/corner-URF.png) | `RFU` | `(F'R) (UR2U') R' (FR) (UR2U') R` | `F'RU R2 U'R'F RU R2 U'R` |
+| ![Corner URF](images/cube/tiny/corner-URF.png) | `FUR` | `R2 U' RM'x L2M2 (ULU') R' (UL'U') L'R'U` | `R2 U'R M' x L2M2 ULU' R' UL'U'L' R' U` |
+| ![Corner DRB](images/cube/tiny/corner-DRB.png) | `RBD` | `R'U R2 (URF)' (RU R2 (RU)i) F` | `R'U R2 U'R'F' RU R2 U'R'F` |
+| ![Corner DRB](images/cube/tiny/corner-DRB.png) | `BDR` | `RUR' D (L2x2) U'RU (L2x2) U'D'R` | `RUR' D L2 x2 U'RU L2 x2 U' D' R` |
 
 #### L face corners orientation and permutation
 | piece | name | RH Setup | RH full | SM full |
 | --- | --- | --- | --- | --- |
-| ![Corner DLF](readme/tiny/corner-DLF.png) | `LFD` | `L2 [LBU]` | `[LFD] R2 ([LFD])i` | `L2 U'L'U        R2  U'LU L2` |
-| ![Corner DLF](readme/tiny/corner-DLF.png) | `FDL` | `[LBU] L' ([LBU])i` | `[FDL] R2 ([FDL])i` | `U'L' U L'U' LU  R2  U'L' UL U' LU` |
-| ![Corner ULB](readme/tiny/corner-ULB.png) | `LBU` | `U'L'U` | `[LBU] R2 ([LBU])i` | `U' L' U       R2  U' L U` |
-| ![Corner ULB](readme/tiny/corner-ULB.png) | `BUL` | `y (RU) R2 (RU)i y'` | `[BUL] R2 ([BUL])i` | `y RU R2 U'R'  F2  RU R2 U'R' y'` |
-| ![Corner UFL](readme/tiny/corner-UFL.png) | `FLU` | `R' (ULU')` | `[FLU] R2 ([FLU])i` | `R' ULU'  R2  UL'U' R` |
-| ![Corner UFL](readme/tiny/corner-UFL.png) | `LUF` | `L' [LBU]` | `[LUF] R2 ([LUF])i` | `L'U'L'U  R2  U'LUL` |
-| ![Corner DBL](readme/tiny/corner-DBL.png) | `BLD` | `([LBU])i` | `[BLD] R2 ([BLD])i` | `U'LU    R2  U'L'U` |
-| ![Corner DBL](readme/tiny/corner-DBL.png) | `LDB` | `L [LBU]` | `[LDB] R2 ([LDB])i` | `LU'L'U  R2  U'LUL'` |
+| ![Corner DLF](images/cube/tiny/corner-DLF.png) | `LFD` | `L2 [LBU]` | `[LFD] R2 ([LFD])i` | `L2 U'L'U        R2  U'LU L2` |
+| ![Corner DLF](images/cube/tiny/corner-DLF.png) | `FDL` | `[LBU] L' ([LBU])i` | `[FDL] R2 ([FDL])i` | `U'L' U L'U' LU  R2  U'L' UL U' LU` |
+| ![Corner ULB](images/cube/tiny/corner-ULB.png) | `LBU` | `U'L'U` | `[LBU] R2 ([LBU])i` | `U' L' U       R2  U' L U` |
+| ![Corner ULB](images/cube/tiny/corner-ULB.png) | `BUL` | `y (RU) R2 (RU)i y'` | `[BUL] R2 ([BUL])i` | `y RU R2 U'R'  F2  RU R2 U'R' y'` |
+| ![Corner UFL](images/cube/tiny/corner-UFL.png) | `FLU` | `R' (ULU')` | `[FLU] R2 ([FLU])i` | `R' ULU'  R2  UL'U' R` |
+| ![Corner UFL](images/cube/tiny/corner-UFL.png) | `LUF` | `L' [LBU]` | `[LUF] R2 ([LUF])i` | `L'U'L'U  R2  U'LUL` |
+| ![Corner DBL](images/cube/tiny/corner-DBL.png) | `BLD` | `([LBU])i` | `[BLD] R2 ([BLD])i` | `U'LU    R2  U'L'U` |
+| ![Corner DBL](images/cube/tiny/corner-DBL.png) | `LDB` | `L [LBU]` | `[LDB] R2 ([LDB])i` | `LU'L'U  R2  U'LUL'` |
 
 ## Parity
 (1 pattern)
@@ -312,13 +312,13 @@ The Parity case and the cube after the Parity Setup (`U'F2`)
 
 | Parity | J-perm |
 | --- | --- |
-| ![Parity](readme/small/parity-colors.png) | ![J-perm](readme/small/j-perm-color.png) |
+| ![Parity](images/cube/small/parity-colors.png) | ![J-perm](images/cube/small/j-perm-color.png) |
 
 The Parity and J-perm involved pieces
 
 | Parity | J-perm |
 | --- | --- |
-| ![Parity](readme/small/parity.png) | ![J-perm](readme/small/j-perm.png) |
+| ![Parity](images/cube/small/parity.png) | ![J-perm](images/cube/small/j-perm.png) |
 
 ## Credits
 All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
