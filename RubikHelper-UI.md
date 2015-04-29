@@ -20,7 +20,9 @@
 `(FU'R)'` = `F'UR'`  
 `(FU'R)i` = `R'UF'`  
 `(FU'R)m` = `F'UL'`  
-`((FU'R)i)m` = `LU'F'`
+`((FU'R)')m` = `FU'L`  
+`((FU'R)i)m` = `LU'F`  
+`(((FU'R)')i)m` = `L'UF'`
 - Also use parenthesis to execute N times that group (eg. `(M'U)4 (MU)4`).
     - eg:  
 `(FU'R)2` = `FU'RFU'R`  
@@ -74,6 +76,7 @@ This tab has teaching purposes only: it helps the user to identify pieces of the
 - Here the user can click on **edit cube** to setup the cube like a real one, so the tool can help the user to solve his own cube.
     - while "edit cube" is active, click on a cube's piece to show its position name and its current stickers
     - click on face buttons under "faces" to compose the piece name (see 9th point of [Scramble Panel](#scramble-panel))
+    - note: only the same type of piece can be set (if edit an edge it will end editing after the second face clicked, for corners after the third)
 - Click on **show back faces** to hide `F`,`R`,`U` faces and see only `L`,`B`,`D` back-faces (from the inside).
 - Click on **get image** to save the current cube state as an image (use the browser's "save as.." command).
 - The user can also choose the color for each cube's face to match the real cube (it could have colors not compliant with the original Rubik).
