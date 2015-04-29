@@ -9,10 +9,10 @@ RubikHelper.static.RubikTeacher.constants = {}
 
 ### explain
 ```javascript
-RubikHelper.static.RubikTeacher.explain()
+RubikHelper.static.RubikTeacher.explain(name, value)
 ```
 
 ### explainAll
 ```javascript
-RubikHelper.static.RubikTeacher.explainAll()
+RubikHelper.static.RubikTeacher.explainAll(array, log)
 ```
