@@ -1,6 +1,4 @@
-## Vademecum for Beginners
-
-### Table of contents
+## Table of contents
 
 - [Notation](#notation)
     - [Faces and Slices](#faces-and-slices)
