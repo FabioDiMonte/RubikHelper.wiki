@@ -59,7 +59,8 @@ or, more easily: `[RU] M2 ([RU])i`
 - Here the user can see the button **get pattern** which evaluate the scrambled cube and get the **M2R2 sequence** to solve it.
 - Click on the **execute** button in this tab to watch it solve the cube!
 - The **replay** feature currently allows the user to re-scramble the cube in order to execute the solve process once again.
-- This tab accepts only pieces or faces comma separated (eg. `RF,UR,LD,R-,B2,FUR,BLD`).
+- This tab accepts only pieces or faces comma separated.
+    - eg. `RF,UR,LD,R-,B2,FUR,BLD`
 - For each piece written here, it expands its pattern as full (ie. including `Setup, M2/R2, Unsetup`)
 
 ## Explain Panel
