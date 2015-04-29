@@ -1,4 +1,4 @@
-#### vademecum for beginners
+## Vademecum for Beginners
 
 ## Table of contents
 
