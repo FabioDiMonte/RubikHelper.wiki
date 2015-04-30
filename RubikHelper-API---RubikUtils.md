@@ -547,7 +547,8 @@ RubikHelper.static.RubikUtils.expand.pattern(pattern)
 ```
 Returns an array of moves combining the mix of given patterns.
 > eg.  
-> `['CC3','F-','DR']` -> `['R-','U-','R','U','R-','U-','R','U','F-','U','R2','U-','M2','U','R2','U-']`
+> calling `expand.pattern(['CC3','F-','DR']);` will return this array:  
+> `['R-','U-','R','U','R-','U-','R','U','F-','U','R2','U-','M2','U','R2','U-']`
 
 - params
     - `{Array}` `pattern` : an array of patterns, pieces and moves
@@ -569,10 +570,10 @@ Returns an array of simple moves from an user typed sequence of moves.
     - `{Array}` : the array of simple face rotations
 
 > Some examples  
-> parse.moves('U2FitriX');                 -> 'U2,F-,R-,x+'  
-> parse.moves('U2FitriX',true);            -> 'U+,U+,F-,R-,x+'  
-> parse.moves('U2FitriX',false,true);      -> 'U2,F-,R-,M+,x+'  
-> parse.moves('U2FitriX',true,true,true);  -> 'U+,U+,F-,r-,x+'  
+> `parse.moves('U2FitriX');`                 -> `'U2,F-,R-,x+'`  
+> `parse.moves('U2FitriX',true);`            -> `'U+,U+,F-,R-,x+'`  
+> `parse.moves('U2FitriX',false,true);`      -> `'U2,F-,R-,M+,x+'`  
+> `parse.moves('U2FitriX',true,true,true);`  -> `'U+,U+,F-,r-,x+'`  
 >   
 > You can also use parenthesis for grouping and square brackets for pieces  
 > eg.
