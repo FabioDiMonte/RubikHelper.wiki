@@ -3,6 +3,9 @@
 [Examples](#examples)
 
 # Overview
+```javascript
+RubikHelper.static.RubikSolver
+```
 Static Class that provides all solving methods needed to clear a scrambled cube.
 
 [Properties](#properties) | 
