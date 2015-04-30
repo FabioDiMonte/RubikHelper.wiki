@@ -3,7 +3,6 @@
 [Examples](#examples)
 
 # Overview
-
 [Properties](#properties) | 
 [Methods](#methods)
 
@@ -16,8 +15,6 @@
 
 ## Methods
 
-#### RubikSolver
-
 | name | returns | notes |
 | --- | --- | --- |
 | [`explainCallback(name, value)`](#explaincallback) | `void` |  |
@@ -27,29 +24,31 @@ Group of methods for various checks before the solving process begins.
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`orientedCube(cube)`](#checkorientedcube) | `Boolean` |  |
-| [`correctPieces(cube)`](#checkcorrectpieces) | `Boolean` |  |
+| [`orientedCube(cube)`](#checkorientedcube) | `Boolean` | Checks if the cube is correctly oriented. |
+| [`correctPieces(cube)`](#checkcorrectpieces) | `Boolean` | Checks if cube have no duplicated pieces. |
 
 #### RubikSolver.service
 Group of methods used during the solving process.
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`freeTarget(cube, type, medgeSafe, full)`](#servicefreetarget) | `String|false` |  |
-| [`opposite(piece, is_buffer)`](#serviceopposite) | `String` |  |
+| [`freeTarget(cube, type, medgeSafe, full)`](#servicefreetarget) | `String|false` | Returns unoriented/unpermuted pieces of given cube. |
+| [`opposite(piece, is_buffer)`](#serviceopposite) | `String` | Returns the opposite piece of the given one. |
 
 #### RubikSolver.solve
 Group of methods for the solving process.
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`explain(cube)`](#solveexplain) | `Object` |  |
-| [`full(cube, type)`](#solvefull) | `Array` |  |
-| [`pieces(cube, buffer, MR)`](#solvepieces) | `Array` |  |
-| [`edgesUnoriented(cube)`](#solveedgesunoriented) | `Array` |  |
-| [`mEdgesUnoriented(flipped)`](#solvemedgesunoriented) | `Array` |  |
+| [`explain(cube)`](#solveexplain) | `Object` | Returns an object with solve and explain arrays. |
+| [`full(cube, type)`](#solvefull) | `Array` | Returns the complete list of moves to solve the given cube. |
+| [`pieces(cube, buffer, MR)`](#solvepieces) | `Array` | Solves a single type of pieces (edges or corners) from a scrambled cube. |
+| [`edgesUnoriented(cube)`](#solveedgesunoriented) | `Array` | Returns a list of orient patterns to correctly orient all the edges. |
+| [`mEdgesUnoriented(flipped)`](#solvemedgesunoriented) | `Array` | Returns an array of orient patterns to correctly orient all M-Edges. |
 
 # Details
+[Properties](#properties-detailed) |
+[Methods](#methods-detailed)
 
 ## Properties detailed
 
@@ -89,7 +88,7 @@ Returns `TRUE` if the cube is correctly oriented (`F` on Front, `U` on Up, ...),
 ```javascript
 RubikHelper.static.RubikSolver.check.correctPieces(cube)
 ```
-Returns TRUE if all pieces are single instances.
+Returns `TRUE` if all pieces are single instances.
 
 - params
     - `{Object}` `cube` : the scrambled cube to check
@@ -100,7 +99,7 @@ Returns TRUE if all pieces are single instances.
 ```javascript
 RubikHelper.static.RubikSolver.service.freeTarget(cube, type, medgeSafe, fullList)
 ```
-Returns the first unoriented/unpermuted piece of given cube
+Returns the first unoriented/unpermuted piece of given cube.
 - params
     - `{Object}` `cube` : the scrambled cube to search into
     - `{Number}` `type` : the type of piece to search for
@@ -108,8 +107,8 @@ Returns the first unoriented/unpermuted piece of given cube
     - `{Boolean}` `fullList` : whether should return the first quicker piece left to solve, or the full list of pieces
 - returns
     - `{String}` : the unoriented/unpermuted piece
-    - `{Array}` :  the list of unoriented/unpermuted piece
-    - `{Boolean}` : FALSE if nothing found
+    - `{Array}` :  the list of unoriented/unpermuted pieces if `fullList = true`
+    - `{Boolean}` : `FALSE` if nothing found
 
 > Notes  
 > type=1 : searches for both edges and corners  
@@ -120,7 +119,7 @@ Returns the first unoriented/unpermuted piece of given cube
 ```javascript
 RubikHelper.static.RubikSolver.service.opposite(piece, is_buffer)
 ```
-Returns the opposite piece of the one passed as argument, considering the M2/R2 pattern
+Returns the opposite piece of the one passed as argument, considering the M2/R2 pattern.
 - params
     - `{String}` `piece` : the piece to search for
     - `{Boolean}` `is_buffer` : whether it will opposite pieces on buffer line or not
@@ -128,8 +127,8 @@ Returns the opposite piece of the one passed as argument, considering the M2/R2 
     - `{String}`
 
 > Notes  
-> it will only return the opposite of `[UF|FU]`, `[DB|BD]`, `[URF|RFU|FUR]`, `[DRB|BDR|RBD]`  
-> if is_buffer:true it will return the opposite of `[DF|FD]`, `[UB|BU]`, `[DFR|RDF|FRD]`, `[UBR|RUB|BRU]`  
+> this method will only return the opposite of `[UF|FU]`, `[DB|BD]`, `[URF|RFU|FUR]`, `[DRB|BDR|RBD]`  
+> when `is_buffer = true` it will return the opposite of `[DF|FD]`, `[UB|BU]`, `[DFR|RDF|FRD]`, `[UBR|RUB|BRU]`  
 > the returned piece will have the same orientation of given piece  
 > if the piece is not an M-slice's edge or an R-face's corner, it will return the piece itself
 
@@ -152,7 +151,7 @@ It calls `solve.full()` and returns an object with solve (`s`) and explain (`e`)
 ```javascript
 RubikHelper.static.RubikSolver.solve.full(cube, type)
 ```
-Returns the complete list of moves to solve the given cube
+Returns the complete list of moves to solve the given cube.
 - params
     - `{Object}` `cube` : the scrambled cube to be solved 
     - `{Number}` `type` : the type of return (default: 0)
