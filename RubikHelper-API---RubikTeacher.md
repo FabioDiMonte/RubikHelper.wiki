@@ -3,6 +3,8 @@
 [Examples](#examples)
 
 # Overview
+Static Class that provides methods and constants in order to explain the [solving process](./RubikHelper-API---RubikSolver#solvefull).
+
 [Properties](#properties) | 
 [Methods](#methods)
 

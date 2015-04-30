@@ -3,6 +3,8 @@
 [Examples](#examples)
 
 # Overview
+Static Class that provides all solving methods needed to clear a scrambled cube.
+
 [Properties](#properties) | 
 [Methods](#methods)
 

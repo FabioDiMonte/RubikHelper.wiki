@@ -3,6 +3,8 @@
 [Examples](#examples)
 
 # Overview
+Static Class that provides lots of methods and properties used by Rubik-family Classes.
+
 [Properties](#properties) | 
 [Methods](#methods)
 
