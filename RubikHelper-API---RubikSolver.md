@@ -71,7 +71,8 @@ RubikHelper.static.RubikSolver.explainCallback(name, value)
 ```
 params
 - `name` `{String}` :
-- `value` `{String}` :  
+- `value` `{String}` :
+
 returns `void`
 
 ### check.orientedCube
@@ -81,7 +82,8 @@ RubikHelper.static.RubikSolver.check.orientedCube(cube)
 Returns `TRUE` if the cube is correctly oriented (`F` on Front, `U` on Up, ...), `FALSE` otherwise.
 
 params
-- `cube` `{Object}` : the scrambled cube to check  
+- `cube` `{Object}` : the scrambled cube to check
+
 returns `{Boolean}`
 
 ### check.correctPieces
@@ -91,7 +93,8 @@ RubikHelper.static.RubikSolver.check.correctPieces(cube)
 Returns TRUE if all pieces are single instances.
 
 params
-- `cube` `{Object}` : the scrambled cube to check  
+- `cube` `{Object}` : the scrambled cube to check
+
 returns `{Boolean}`
 
 ### service.freeTarget
@@ -108,7 +111,8 @@ params
 - `cube` `{Object}` : the scrambled cube to search into
 - `type` `{Number}` : the type of piece to search for
 - `medgeSafe` `{Boolean}` : if true, pieces on M-slice will be considered solved regardless of their rotation
-- `fullList` `{Boolean}` : whether should return the first quicker piece left to solve, or the full list of pieces  
+- `fullList` `{Boolean}` : whether should return the first quicker piece left to solve, or the full list of pieces
+
 returns `{String|Array|Boolean}` : the unoriented/unpermuted piece (or list of pieces) or FALSE if nothing found
 
 ### service.opposite
@@ -124,7 +128,8 @@ Returns the opposite piece of the one passed as argument, considering the M2/R2 
 
 params
 - `piece` `{String}` : the piece to search for
-- `is_buffer` `{Boolean}` : whether it will opposite pieces on buffer line or not  
+- `is_buffer` `{Boolean}` : whether it will opposite pieces on buffer line or not
+
 returns `{String}`
 
 ### solve.explain
@@ -136,7 +141,8 @@ It calls `solve.full()` and returns an object with solve (`s`) and explain (`e`)
 > the explain array should be evaluated by RubikTeacher.explainAll method
 
 params
-- `cube` `{Object}` : the scrambled cube to be solved  
+- `cube` `{Object}` : the scrambled cube to be solved
+
 returns `{{s: Array, e: Array}}`
 
 ### solve.full
@@ -152,7 +158,8 @@ Returns the complete list of moves to solve the given cube
 
 params
 - `cube` `{Object}` : the scrambled cube to be solved 
-- `type` `{Number}` : the type of return (default: 0)  
+- `type` `{Number}` : the type of return (default: 0)
+
 returns `{Array}` : depending on type param, will return the solving sequence with M2R2 method
 
 ### solve.pieces
@@ -164,7 +171,8 @@ Solves a single type of pieces (edges or corners) from a scrambled cube.
 params
 - `cube` `{Object}` : the scrambled cube to be solved 
 - `buffer` `{String}` : the buffer piece  
-- `MR` `{Array}` : list of moves between setup and unsetup ('M2' or 'R2')  
+- `MR` `{Array}` : list of moves between setup and unsetup ('M2' or 'R2')
+
 returns `{Array}` : ordered list of pieces to be moved
 
 ### solve.edgesUnoriented
@@ -174,7 +182,8 @@ RubikHelper.static.RubikSolver.solve.edgesUnoriented(cube)
 Returns a list of orient patterns to correctly orient all the edges.
 
 params
-- `cube` `{Object}` : the scrambled cube to be solved  
+- `cube` `{Object}` : the scrambled cube to be solved
+
 returns `{Array}`
 
 ### solve.mEdgesUnoriented
@@ -184,5 +193,6 @@ RubikHelper.static.RubikSolver.solve.mEdgesUnoriented(flipped)
 Returns an array of orient patterns to correctly orient all M-Edges.
 
 params
-- `flipped` `{Array}` :   
+- `flipped` `{Array}` :
+
 returns `{Array}`
