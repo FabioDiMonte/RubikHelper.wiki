@@ -41,7 +41,7 @@ Group of methods which return a `Boolean` values if the given _move_ can be proc
 | --- | --- | --- |
 | [`negative(move)`](#canbenegative) | `Boolean` | Checks if given move can be negative |
 | [`mirror(move)`](#canbemirror) | `Boolean` | Checks if given move can be mirrored |
-| [`accepted(move, but, only)`](#canbeaccepted) | `Boolean` | Checks if given move **is** one of `only` param or **is not** one of `but` param |
+| [`accepted(move, only, but)`](#canbeaccepted) | `Boolean` | Checks if given move **is** one of `only` param or **is not** one of `but` param |
 
 #### RubikUtils.service
 Group of service methods used inside and outside the Rubik-family Classes.
@@ -286,8 +286,8 @@ Checks if given move **is** one of `only` param or **is not** one of `but` param
 
 - params
     - `{String}` `move` : the move to check the acceptance criteria
-    - `{String|Array}` `but` : the only move or moves to be accepted
     - `{String|Array}` `only` : the move or moves to be NOT accepted
+    - `{String|Array}` `but` : the only move or moves to be accepted
 - returns
     - `{Boolean}`
 
