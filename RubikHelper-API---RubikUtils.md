@@ -385,7 +385,9 @@ Returns the rotation of a corner, if it's an edge will return true if flipped.
 RubikHelper.static.RubikUtils.service.rotate(piece, dir)
 ```
 Returns the given piece rotated clockwise or counter-clockwise.
-> eg. `FU` -> `UF`, `DFR` -> `FRD`|`RDF`
+> eg.  
+> `FU` -> `UF`
+> `DFR` -> `FRD`|`RDF`
 
 - params
     - `{String}` `piece` : the piece to rotate
@@ -445,13 +447,14 @@ Returns the negative of `move`.
 RubikHelper.static.RubikUtils.math.inverse(move)
 ```
 Returns the inverse (negative) of move.
-> Note  
-> if `move` is a corner orientation pattern, it will return the opposite pattern
 
 - params
     - `{String}` `move` : the single move to get its negative (eg. `R`, `F+`, `U-`, `CC3`, ... )
 - returns
     - `{String}` : the single move with negative sign (eg. `R-`, `F-`, `U+`, `CW3`, ... )
+
+> Notes  
+> if `move` is a corner orientation pattern, it will return the opposite pattern
 
 ### math.mirror
 ```javascript
@@ -531,7 +534,6 @@ Returns the inverse of the passed sign.
 RubikHelper.static.RubikUtils.expand.piece(piece, full)
 ```
 Returns the array of moves corresponding to the Setup pattern for the given piece.
-> if `full = true` it will return the full expanded pattern ( Setup + M2R2 + Unsetup )
 
 - params
     - `{String}` `piece` : the piece to search for
@@ -544,7 +546,8 @@ Returns the array of moves corresponding to the Setup pattern for the given piec
 RubikHelper.static.RubikUtils.expand.pattern(pattern)
 ```
 Returns an array of moves combining the mix of given patterns.
-> eg. `['CC3','F-','DR']` -> `['R-','U-','R','U','R-','U-','R','U','F-','U','R2','U-','M2','U','R2','U-']`
+> eg.  
+> `['CC3','F-','DR']` -> `['R-','U-','R','U','R-','U-','R','U','F-','U','R2','U-','M2','U','R2','U-']`
 
 - params
     - `{Array}` `pattern` : an array of patterns, pieces and moves
@@ -565,18 +568,19 @@ Returns an array of simple moves from an user typed sequence of moves.
 - returns
     - `{Array}` : the array of simple face rotations
 
-> examples  
+> Some examples  
 > parse.moves('U2FitriX');                 -> 'U2,F-,R-,x+'  
 > parse.moves('U2FitriX',true);            -> 'U+,U+,F-,R-,x+'  
 > parse.moves('U2FitriX',false,true);      -> 'U2,F-,R-,M+,x+'  
 > parse.moves('U2FitriX',true,true,true);  -> 'U+,U+,F-,r-,x+'  
 >   
-> you can also use parenthesis for grouping and square brackets for pieces  
-> eg
->     `[dr] d'b (lu)' u2 (r'bu)4 [ulb]`  
->     `((RU[BR])m)i F [LB] (F'[LB])'`  
+> You can also use parenthesis for grouping and square brackets for pieces  
+> eg.
+> `[dr] d'b (lu)' u2 (r'bu)4 [ulb]`  
+> `((RU[BR])m)i F [LB] (F'[LB])'`  
 >   
-> note: use `(...)m` to mirror, `(...)i` to invert and `(...)'` to negative the whole parenthesis content
+> Notes  
+> use `(...)m` to mirror, `(...)i` to invert and `(...)'` to negative the whole parenthesis content
 
 ### parse.pieces
 ```javascript
@@ -612,6 +616,7 @@ Returns a comma separated string with only accepted moves and patterns (faces, s
 - returns
     - `{String}`
 
+> Notes  
 > It accepts all from clear.sequence, plus  
 >     patterns: `_o2u`,`_o2d`,`_o2f`,`_o2b`,`_o4e`,`_o6l`,`_o6r`,`_cw2`,`_cc2`,`_cw3`,`_cc3`,`_ptj`,`_par`
 
