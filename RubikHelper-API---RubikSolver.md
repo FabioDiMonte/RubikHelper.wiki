@@ -99,9 +99,9 @@ returns `{Boolean}`
 RubikHelper.static.RubikSolver.service.freeTarget(cube, type, medgeSafe, fullList)
 ```
 Returns the first unoriented/unpermuted piece of given cube  
-> Note
-> type=1 : searches for both edges and corners
-> type=2 : searches for edges
+> Note  
+> type=1 : searches for both edges and corners  
+> type=2 : searches for edges  
 > type=3 : searches for corners
 
 params
@@ -116,10 +116,10 @@ returns `{String|Array|Boolean}` : the unoriented/unpermuted piece (or list of p
 RubikHelper.static.RubikSolver.service.opposite(piece, is_buffer)
 ```
 Returns the opposite piece of the one passed as argument, considering the M2/R2 pattern
-> Notes
-> it will only return the opposite of `[UF|FU]`, `[DB|BD]`, `[URF|RFU|FUR]`, `[DRB|BDR|RBD]`
-> if is_buffer:true it will return the opposite of `[DF|FD]`, `[UB|BU]`, `[DFR|RDF|FRD]`, `[UBR|RUB|BRU]`
-> the returned piece will have the same orientation of given piece
+> Notes  
+> it will only return the opposite of `[UF|FU]`, `[DB|BD]`, `[URF|RFU|FUR]`, `[DRB|BDR|RBD]`  
+> if is_buffer:true it will return the opposite of `[DF|FD]`, `[UB|BU]`, `[DFR|RDF|FRD]`, `[UBR|RUB|BRU]`  
+> the returned piece will have the same orientation of given piece  
 > if the piece is not an M-slice's edge or an R-face's corner, it will return the piece itself
 
 params
@@ -132,7 +132,7 @@ returns `{String}`
 RubikHelper.static.RubikSolver.solve.explain(cube)
 ```
 It calls `solve.full()` and returns an object with solve (`s`) and explain (`e`) arrays.
-> Note
+> Note  
 > the explain array should be evaluated by RubikTeacher.explainAll method
 
 params
@@ -144,10 +144,10 @@ returns `{{s: Array, e: Array}}`
 RubikHelper.static.RubikSolver.solve.full(cube, type)
 ```
 Returns the complete list of moves to solve the given cube
-> Notes
-> type=0 : the list of pieces and patterns to execute in the correct order
-> type=1 : the uncollapsed list of moves
-> type=2 : the collapsed list of moves
+> Notes  
+> type=0 : the list of pieces and patterns to execute in the correct order  
+> type=1 : the uncollapsed list of moves  
+> type=2 : the collapsed list of moves  
 > type=3 : the inverted list of moves (ie. the scramble list of moves)
 
 params
