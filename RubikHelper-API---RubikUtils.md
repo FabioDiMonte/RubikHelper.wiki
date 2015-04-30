@@ -576,7 +576,7 @@ Returns an array of simple moves from an user typed sequence of moves.
 > `parse.moves('U2FitriX',true,true,true);`  -> `'U+,U+,F-,r-,x+'`  
 >   
 > You can also use parenthesis for grouping and square brackets for pieces  
-> eg.
+> eg.  
 > `[dr] d'b (lu)' u2 (r'bu)4 [ulb]`  
 > `((RU[BR])m)i F [LB] (F'[LB])'`  
 >   
@@ -618,8 +618,8 @@ Returns a comma separated string with only accepted moves and patterns (faces, s
     - `{String}`
 
 > Notes  
-> It accepts all from clear.sequence, plus  
->     patterns: `_o2u`,`_o2d`,`_o2f`,`_o2b`,`_o4e`,`_o6l`,`_o6r`,`_cw2`,`_cc2`,`_cw3`,`_cc3`,`_ptj`,`_par`
+> It accepts all from clear.sequence, other than these patterns:  
+> `_o2u`,`_o2d`,`_o2f`,`_o2b`,`_o4e`,`_o6l`,`_o6r`,`_cw2`,`_cc2`,`_cw3`,`_cc3`,`_ptj`,`_par`
 
 ### clear.sequence
 ```javascript
