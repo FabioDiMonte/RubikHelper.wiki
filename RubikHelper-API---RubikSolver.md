@@ -100,12 +100,7 @@ Returns TRUE if all pieces are single instances.
 ```javascript
 RubikHelper.static.RubikSolver.service.freeTarget(cube, type, medgeSafe, fullList)
 ```
-Returns the first unoriented/unpermuted piece of given cube  
-> Note  
-> type=1 : searches for both edges and corners  
-> type=2 : searches for edges  
-> type=3 : searches for corners
-
+Returns the first unoriented/unpermuted piece of given cube
 - params
     - `{Object}` `cube` : the scrambled cube to search into
     - `{Number}` `type` : the type of piece to search for
@@ -116,31 +111,33 @@ Returns the first unoriented/unpermuted piece of given cube
     - `{Array}` :  the list of unoriented/unpermuted piece
     - `{Boolean}` : FALSE if nothing found
 
+> Notes  
+> type=1 : searches for both edges and corners  
+> type=2 : searches for edges  
+> type=3 : searches for corners
+
 ### service.opposite
 ```javascript
 RubikHelper.static.RubikSolver.service.opposite(piece, is_buffer)
 ```
 Returns the opposite piece of the one passed as argument, considering the M2/R2 pattern
-> Notes  
-> it will only return the opposite of `[UF|FU]`, `[DB|BD]`, `[URF|RFU|FUR]`, `[DRB|BDR|RBD]`  
-> if is_buffer:true it will return the opposite of `[DF|FD]`, `[UB|BU]`, `[DFR|RDF|FRD]`, `[UBR|RUB|BRU]`  
-> the returned piece will have the same orientation of given piece  
-> if the piece is not an M-slice's edge or an R-face's corner, it will return the piece itself
-
 - params
     - `{String}` `piece` : the piece to search for
     - `{Boolean}` `is_buffer` : whether it will opposite pieces on buffer line or not
 - returns
     - `{String}`
 
+> Notes  
+> it will only return the opposite of `[UF|FU]`, `[DB|BD]`, `[URF|RFU|FUR]`, `[DRB|BDR|RBD]`  
+> if is_buffer:true it will return the opposite of `[DF|FD]`, `[UB|BU]`, `[DFR|RDF|FRD]`, `[UBR|RUB|BRU]`  
+> the returned piece will have the same orientation of given piece  
+> if the piece is not an M-slice's edge or an R-face's corner, it will return the piece itself
+
 ### solve.explain
 ```javascript
 RubikHelper.static.RubikSolver.solve.explain(cube)
 ```
 It calls `solve.full()` and returns an object with solve (`s`) and explain (`e`) arrays.
-> Note  
-> the explain array should be evaluated by RubikTeacher.explainAll method
-
 - params
     - `{Object}` `cube` : the scrambled cube to be solved
 - returns
@@ -148,22 +145,25 @@ It calls `solve.full()` and returns an object with solve (`s`) and explain (`e`)
         - `{Array}` `s` : solve array
         - `{Array}` `e` : explain array
 
+> Notes  
+> the explain array should be evaluated by RubikTeacher.explainAll method
+
 ### solve.full
 ```javascript
 RubikHelper.static.RubikSolver.solve.full(cube, type)
 ```
 Returns the complete list of moves to solve the given cube
-> Notes  
-> type=0 : the list of pieces and patterns to execute in the correct order  
-> type=1 : the uncollapsed list of moves  
-> type=2 : the collapsed list of moves  
-> type=3 : the inverted list of moves (ie. the scramble list of moves)
-
 - params
     - `{Object}` `cube` : the scrambled cube to be solved 
     - `{Number}` `type` : the type of return (default: 0)
 - returns
     - `{Array}` : depending on type param, will return the solving sequence with M2R2 method
+
+> Notes  
+> type=0 : the list of pieces and patterns to execute in the correct order  
+> type=1 : the uncollapsed list of moves  
+> type=2 : the collapsed list of moves  
+> type=3 : the inverted list of moves (ie. the scramble list of moves)
 
 ### solve.pieces
 ```javascript
@@ -196,6 +196,6 @@ RubikHelper.static.RubikSolver.solve.mEdgesUnoriented(flipped)
 Returns an array of orient patterns to correctly orient all M-Edges.
 
 - params
-    - `flipped` `{Array}` :
+    - `{Array}` `flipped` :
 - returns
     - `{Array}`
