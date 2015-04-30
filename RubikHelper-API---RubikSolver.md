@@ -32,7 +32,7 @@ Group of methods used during the solving process.
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`freeTarget(cube, type, medgeSafe, full)`](#servicefreetarget) | `String|false` | Returns unoriented/unpermuted pieces of given cube. |
+| [`freeTarget(cube, type, medgeSafe, full)`](#servicefreetarget) | `String|Array|Boolean` | Returns unoriented/unpermuted pieces of given cube. |
 | [`opposite(piece, is_buffer)`](#serviceopposite) | `String` | Returns the opposite piece of the given one. |
 
 #### RubikSolver.solve
