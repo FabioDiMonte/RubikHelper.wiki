@@ -90,9 +90,9 @@ function getImage()
 - returns
     - `{String}`
 
-### highlightPieces
+### highlight
 ```javascript
-function highlightPiece(pieces)
+function highlight(pieces)
 ```
 
 - params
