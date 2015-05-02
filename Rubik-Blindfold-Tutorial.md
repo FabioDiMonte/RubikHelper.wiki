@@ -19,6 +19,7 @@
     - [Edges orientation and permutation](#edges-orientation-and-permutation)
     - [Corners orientation and permutation](#corners-orientation-and-permutation)
 - [Parity](#parity)
+- [Exercises](#exercises)
 - [Credits](#credits)
 
 ## Notation
@@ -319,6 +320,23 @@ The Parity and J-perm involved pieces
 | Parity | J-perm |
 | --- | --- |
 | ![Parity](images/cube/small/parity.png) | ![J-perm](images/cube/small/j-perm.png) |
+
+## Exercises
+
+#### the parity pattern
+At cube solved, blindly execute this sequence:
+> `U-,F2,L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-,F2,U+`  
+
+Now your cube is in parity case, about 50% of solving processes.  
+There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.  
+You can choose any pattern you know that swap these 4 pieces, i'm used to use the J-perm, from the PLL patterns of the Fridrich method.
+> `L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-`
+
+To let this pattern solve the parity though, first you need to place these pieces in a J-perm position and then execute it.  
+ie:
+> `U-,F2`
+
+Consider this as _Setup move_, then execute the J-perm and do the Unsetup (`F2,U+`).
 
 ## Credits
 All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
