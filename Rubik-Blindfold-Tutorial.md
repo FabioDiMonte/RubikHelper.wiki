@@ -323,7 +323,7 @@ The Parity and J-perm involved pieces
 
 ## Exercises
 
-#### the parity pattern
+#### 1. The parity pattern
 At cube solved, blindly execute this sequence:
 > `U-,F2,L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-,F2,U+`  
 
@@ -342,7 +342,7 @@ Another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki
 > `F2,y-`
 
 So that another parity solving pattern could be:
-> `F2,y-,L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,y+,F2`
+> `F2,y-,L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+,y+,F2`
 
 But i never tried it! :)
 
