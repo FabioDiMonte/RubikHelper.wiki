@@ -56,5 +56,47 @@ function RubikCubeIso(ID, options)
 
 ## Properties detailed
 
+### _renderOptions
+type `Object`
+
+### iso
+type `Object`
+
 ## Methods detailed
+
+### backfaceState
+```javascript
+function backfaceState()
+```
+
+- returns
+    - `{Boolean}`
+
+### backfaceToggle
+```javascript
+function backfaceToggle(force)
+```
+
+- params
+    - `{Boolean}` `force`
+- returns
+    - `void`
+
+### getImage
+```javascript
+function getImage()
+```
+
+- returns
+    - `{String}`
+
+### highlightPieces
+```javascript
+function highlightPiece(pieces)
+```
+
+- params
+    - `{Array}` `pieces`
+- returns
+    - `void`
 
