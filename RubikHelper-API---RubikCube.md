@@ -38,29 +38,25 @@ function RubikCube(ID, options)
 | name | type | notes |
 | --- | --- | --- |
 | [`$el`](#$el) | `jQuery` |  |
-| [`options`](#options) | `Object` |  |
-| [`currentCube`](#currentcube) | `Object` |  |
+| [`_options`](#options) | `Object` |  |
+| [`_currentCube`](#currentcube) | `Object` |  |
 
 ## Methods
 
 | name | returns | notes |
 | --- | --- | --- |
-| [`willRender()`](#willrender) | `void` | does nothing here: needs to be overridden |
-| [`didRender()`](#didrender) | `void` | does nothing here: needs to be overridden |
-| [`render(pieces)`](#render) | `void` | does nothing here: needs to be overridden |
-| [`getCube()`](#getcube) | `Object` | shorthand for [getObjectFromCube](#getobjectfromcube) |
-| [`setCube(cube)`](#setcube) | `void` | shorthand for [setCubeFromObject](#setcubefromobject) |
-| [`execute(sequence, duration)`](#execute) | `void` | shorthand for [setCubeFromSequence](#setcubefromsequence) |
-| [`getObjectFromCube()`](#getobjectfromcube) | `Object` |  |
-| [`setCubeFromObject(cube)`](#setcubefromobject) | `void` |  |
-| [`setCubeFromSequence(sequence, duration)`](#setcubefromsequence) | `void` |  |
-| [`getPiece(piece)`](#getpiece) | `String` | calls [`RubikUtils.service.getStickersFromPiece`](./RubikUtils#servicegetstickersfrompiece) |
-| [`setPiece(piece, stickers)`](#setpiece) | `void` | shorthand for [setPieceFromStickers](#setpiecefromstickers) |
-| [`setPieceFromStickers(piece, stickers)`](#setpiecefromstickers) | `void` |  |
-| [`updateColors(colors)`](#updatecolors) | `void` |  |
 | [`axisRotation(move)`](#axisrotation) | `String` |  |
-| [`rotatedPieces(move)`](#rotatedpieces) | `Object` |  |
+| [`didRender()`](#didrender) | `void` | does nothing here: needs to be overridden |
+| [`execute(sequence, duration)`](#execute) | `void` |  |
+| [`getCube()`](#getcube) | `Object` |  |
+| [`getPiece(piece)`](#getpiece) | `String` | calls [`RubikUtils.service.getStickersFromPiece`](./RubikHelper-API---RubikUtils#servicegetstickersfrompiece) |
 | [`orientedPiece(target, move)`](#orientedpiece) | `String` |  |
+| [`render(pieces)`](#render) | `void` | does nothing here: needs to be overridden |
+| [`rotatedPieces(move)`](#rotatedpieces) | `Object` |  |
+| [`setCube(cube)`](#setcube) | `void` |  |
+| [`setPiece(piece, stickers)`](#setpiece) | `void` |  |
+| [`updateColors(colors)`](#updatecolors) | `void` |  |
+| [`willRender()`](#willrender) | `void` | does nothing here: needs to be overridden |
 
 # Details
 [Params](#params-detailed) | 
