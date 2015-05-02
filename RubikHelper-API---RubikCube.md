@@ -49,7 +49,7 @@ function RubikCube(ID, options)
 | [`didRender()`](#didrender) | `void` | does nothing here: needs to be overridden |
 | [`execute(sequence, duration)`](#execute) | `void` |  |
 | [`getCube()`](#getcube) | `Object` |  |
-| [`getPiece(piece)`](#getpiece) | `String` | calls [`RubikUtils.service.getStickersFromPiece`](./RubikHelper-API---RubikUtils#servicegetstickersfrompiece) |
+| [`getPiece(piece)`](#getpiece) | `String` | calls [`getStickersFromPiece`](./RubikHelper-API---RubikUtils#servicegetstickersfrompiece) on [RubikUtils.service](./RubikHelper-API---RubikUtils#rubikutilsservice). |
 | [`orientedPiece(target, move)`](#orientedpiece) | `String` |  |
 | [`render(pieces)`](#render) | `void` | does nothing here: needs to be overridden |
 | [`rotatedPieces(move)`](#rotatedpieces) | `Object` |  |
