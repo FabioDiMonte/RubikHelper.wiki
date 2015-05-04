@@ -313,7 +313,7 @@ The Parity case and the cube after the Parity Setup (`U'F2`)
 
 | Parity | J-perm |
 | --- | --- |
-| ![Parity](images/cube/small/parity-colors.png) | ![J-perm](images/cube/small/j-perm-color.png) |
+| ![Parity](images/cube/small/parity-colors.png) | ![J-perm](images/cube/small/j-perm-colors.png) |
 
 The Parity and J-perm involved pieces
 
