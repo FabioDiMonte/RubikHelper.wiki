@@ -435,11 +435,12 @@ This means that starting from a solved cube, if you perform a single permutation
 > eg. performing this pattern:  
 > `[RF]` : `x U'R2U M2 U'R2U x'`  
 > you'll see the `M` layer rotated half way around.  
-![RF](images/cube/tiny/ex_rf.png)
+![RF](images/cube/small/ex_rf.png)  
 > So, to have the rest of the cube unscrambled, you'll need a second permutation:  
 > `[FL]` : `U'L'U M2 U'LU`  
-> Now all the cube is 'solved', except for pieces `FR`, `FL` and _buffer_ (`DF`).
-![RF-FL](images/cube/tiny/ex_rf-fl.png)
+> Now all the cube is 'solved', except for pieces `FR`, `FL` and _buffer_ (`DF`).  
+![RF-FL](images/cube/small/ex_rf-fl.png)  
+> As you can see, the _buffer_ (`DF`) is in position `RF`, the piece `FR` is in position `LF` and the piece `FL` is in position `DF`.
 
 ## Credits
 All M2R2 patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).  
