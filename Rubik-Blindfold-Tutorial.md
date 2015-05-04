@@ -313,6 +313,7 @@ Note: patterns for pieces `URF` and `DRB` don't have the usual format `Setup / R
 
 #### 1. The parity pattern
 The parity case involves these 4 pieces:
+
 ![Parity](images/cube/small/parity.png)
 
 In order to better understand this case and its solving sequence, blindly execute this sequence on a solved cube:
@@ -333,16 +334,13 @@ Here you can choose any pattern that swaps these 4 pieces, but i'm used to use t
 
 ![J-Perm](images/cube/small/j-perm.png)
 
-Note that if you like to use `DLF` as buffer instead of `DFR`, then you'll have to swap corners on the `L` face, mirroring the J-perm:
-> `R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+`
-
 To let this pattern solve the parity though, first you need to place these pieces in a J-perm position (the Setup move):
 > `U-,F2`
 
 To make things clearer, consider the full parity pattern as follows:
 > `(U-,F2)` , `(L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-)` , `(F2,U+)`
 
-| pieces | name | RH full | SM |
+| pieces | name | RH | SM |
 | --- | --- | --- | --- | --- |
 | ![J-Perm](images/cube/tiny/j-perm.png) | _J-Perm_ | `(L'U2) LU (L'U2) (RU') L (RU')i` | `L'U2 LU L'U2 RU' LUR'` |
 | ![Parity](images/cube/tiny/parity.png) | _Parity_ | `(U'F2) [PTJ] (U'F2)i` | `U'F2 L'U2 LU L'U2 RU' LUR' F2U` |
@@ -359,7 +357,7 @@ Also note that another suitable pattern could be the [N-perm](https://www.speeds
 So that another parity solving pattern could be:
 > `(F2,y+)` , `(L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+)` , `(y-,F2)`
 
-| pieces | name | RH full | SM |
+| pieces | name | RH | SM |
 | --- | --- | --- | --- | --- |
 | ![N-Perm](images/cube/tiny/n-perm.png) | _N-Perm_ | `((L'UR') U2 (L'UR')')2 U` | `L'UR' U2 LU'R L'UR' U2 LU'R U` |
 | ![Parity](images/cube/tiny/parity.png) | _Parity_ | `(F2y) [PTN] (F2y)i` | `F2y L'UR' U2 LU'R L'UR' U2 LU'R U y'F2` |
