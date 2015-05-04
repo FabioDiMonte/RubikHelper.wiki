@@ -321,7 +321,21 @@ Note: patterns for pieces `URF` and `DRB` don't have the usual format `Setup / R
 
 ## Exercises
 
-#### 1. The parity pattern
+#### 1. Edges couples permutation
+Using the M2R2 method, either for edges and for corners (except for M-edges), the full permutation pattern include a 180° rotation (for `M` or `R` layers).
+
+This means that starting from a solved cube, if you perform a single permutation pattern you won't have the cube unscrambled unless you'll perform a second permutation pattern of the same type (edge or corner).
+> eg. performing this pattern:  
+> `[RF]` : `x U'R2U M2 U'R2U x'`  
+> you'll see the `M` layer rotated half way around.  
+![RF](images/cube/small/ex_rf.png)  
+> So, to have the rest of the cube unscrambled, you'll need a second permutation:  
+> `[FL]` : `U'L'U M2 U'LU`  
+> Now all the cube is 'solved', except for pieces `FR`, `FL` and _buffer_ (`DF`).  
+![RF-FL](images/cube/small/ex_rf-fl.png)  
+> As you can see, the _buffer_ (`DF`) is in position `RF`, the piece `FR` is in position `LF` and the piece `FL` is in position `DF`.
+
+#### 2. The parity pattern
 The parity case involves these 4 pieces:  
 ![Parity](images/cube/small/parity.png)
 
@@ -376,7 +390,7 @@ Cube states in sequence:
 | --- | --- | --- | --- |
 | ![Parity](images/cube/tiny/parity-colors.png) | ![N-Perm-b before](images/cube/tiny/n-perm_b-colors.png) | ![N-Perm-b after](images/cube/tiny/n-perm_b-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
-#### 2. The parity pattern on L face
+#### 3. The parity pattern on L face
 The parity case on `L` face involves these 4 pieces:  
 ![Parity](images/cube/small/parity-l.png)
 
@@ -428,19 +442,6 @@ Cube states in sequence:
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
 | ![Parity](images/cube/tiny/parity-l-colors.png) | ![N-Perm-a before](images/cube/tiny/n-perm_a-colors.png) | ![N-Perm-a after](images/cube/tiny/n-perm_a-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
-
-#### 3. Edges couples permutation
-Using the M2R2 method, either for edges and for corners (except for M-edges), the full permutation pattern include a 180° rotation (for `M` or `R` layers).  
-This means that starting from a solved cube, if you perform a single permutation pattern you won't have the cube unscrambled unless you'll perform a second permutation pattern of the same type (edge or corner).
-> eg. performing this pattern:  
-> `[RF]` : `x U'R2U M2 U'R2U x'`  
-> you'll see the `M` layer rotated half way around.  
-![RF](images/cube/small/ex_rf.png)  
-> So, to have the rest of the cube unscrambled, you'll need a second permutation:  
-> `[FL]` : `U'L'U M2 U'LU`  
-> Now all the cube is 'solved', except for pieces `FR`, `FL` and _buffer_ (`DF`).  
-![RF-FL](images/cube/small/ex_rf-fl.png)  
-> As you can see, the _buffer_ (`DF`) is in position `RF`, the piece `FR` is in position `LF` and the piece `FL` is in position `DF`.
 
 ## Credits
 All M2R2 patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).  
