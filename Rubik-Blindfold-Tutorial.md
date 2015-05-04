@@ -356,7 +356,7 @@ Cube states in sequence:
 
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
-| ![Parity](images/cube/tiny/parity-color.png) | ![J-Perm](images/cube/tiny/j-perm-color.png) | ![J-Perm](images/cube/tiny/j-perm-color-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
+| ![Parity](images/cube/tiny/parity-colors.png) | ![J-Perm](images/cube/tiny/j-perm-colors.png) | ![J-Perm](images/cube/tiny/j-perm-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
 Also note that another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki/index.php/PLL#N_Permutation_:_b) using this other Setup move:
 > `F2,y+`
@@ -373,7 +373,7 @@ Cube states in sequence:
 
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
-| ![Parity](images/cube/tiny/parity-color.png) | ![N-Perm](images/cube/tiny/n-perm-color.png) | ![N-Perm](images/cube/tiny/n-perm-color-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
+| ![Parity](images/cube/tiny/parity-colors.png) | ![N-Perm](images/cube/tiny/n-perm-colors.png) | ![N-Perm](images/cube/tiny/n-perm-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
 ## Credits
 All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
