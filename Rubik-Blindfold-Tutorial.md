@@ -134,7 +134,7 @@ if `URF` is the second one (and so `R` is rotated), execute the opposite pattern
 
 - Evaluate which edges need to be oriented
     - check every piece's colors and their positions on its faces
-    - on faces `U`, `D`, `F` and `B` there shouldn't be `L` neither `R` colors
+    - on faces `U`, `D`, `F` and `B` there shouldn't be `L` colors and neither `R`'s
     - edges that need to be oriented are always in pairs (can be 2, 4, 6, ...)
 - following first 2 patterns will orient 2 or 4 edges on `U` face
 - other patterns orient 6 edges in total: 4 edges on `U` face plus other 2 edges (1 on `D` and the other on `L` or `R` face)
@@ -143,9 +143,16 @@ if `URF` is the second one (and so `R` is rotated), execute the opposite pattern
 | pieces | name | RH | SM |
 | --- | --- | --- | --- |
 | ![Orient 2 edges](images/cube/tiny/o2e.png) | `O2U` | `(M'U)3 U (MU)3 U` | `M'U M'U M'U2 MU MU MU2` |
-| ![Orient 4 edges](images/cube/tiny/o4e.png) | `O4E` | `(M'U)4 (MU)4` | `M'U M'U M'U M'U MU MU MU MU` |
+| ![Orient 4 edges](images/cube/tiny/o4e.png) | `O4U` | `(M'U)4 (MU)4` | `M'U M'U M'U M'U MU MU MU MU` |
 | ![Orient 6 edges and L](images/cube/tiny/o6l.png) | `O6L` | `(R'FRU)5` | `R'FRU R'FRU R'FRU R'FRU R'FRU` |
 | ![Orient 6 edges and R](images/cube/tiny/o6r.png) | `O6R` | `(LF'L'U')5` | `LF'L'U' LF'L'U' LF'L'U' LF'L'U' LF'L'U'` |
+
+> Notes:  
+> If the 2 or 4 edges that need to be oriented are all on a different face (one from `M` layer), using RubikHelper you can directly reference the correct pattern changing the last letter with the involved face:  
+> eg.  
+> if all edges are on `D` face then execute `O2D` or `O4D`  
+> if all edges are on `F` face then execute `O2F` or `O4F`  
+> and so on.
 
 ### Corners orientation
 (4 patterns)
