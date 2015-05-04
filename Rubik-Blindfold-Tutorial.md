@@ -393,7 +393,7 @@ As you can imagine, the parity solving pattern should slightly change, given tha
 | pieces | name | RH | SM |
 | --- | --- | --- | --- | --- |
 | ![J-Perm-b](images/cube/tiny/j-perm_b.png) | _J-Perm_ | `((L'U2) LU (L'U2) (RU') L (RU')i)m` | `RU2 R'U' RU2 L'U R'U'L` |
-| ![Parity](images/cube/tiny/parity-l.png) | _Parity_ | `((U'F2) [PTJ] (U'F2)i)m` | `UF2 RU2 R'U' RU2 L'U R'U'L F2U-` |
+| ![Parity](images/cube/tiny/parity-l.png) | _Parity_ | `((U'F2) [PTJ] (U'F2)i)m` | `UF2 RU2 R'U' RU2 L'U R'U'L F2U'` |
 
 Cube states in sequence:
 
