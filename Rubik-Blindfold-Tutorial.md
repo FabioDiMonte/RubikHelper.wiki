@@ -312,24 +312,31 @@ Note: patterns for pieces `URF` and `DRB` don't have the usual format `Setup / R
 ## Exercises
 
 #### 1. The parity pattern
-At cube solved, blindly execute this sequence:
+The parity case involves these 4 pieces:
+![Parity](images/cube/small/parity.png)
+
+In order to better understand this case and its solving sequence, blindly execute this sequence on a solved cube:
 > `U-,F2,L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-,F2,U+`  
 
 Now your cube is in parity case, about 50% of solving processes.  
-There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.  
+There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.
+
+![Parity](images/cube/small/parity-colors.png)
 
 Executing back that same sequence will restore the cube at its previous state, which should be the solved state.  
 It's composed by a Setup move (will call it `[S]`), the `J-perm` and then the relative Unsetup.  
 Something like:
 > `[S] [J-perm] [S']`
 
-Here you can choose any pattern that swaps these 4 pieces, but i'm used to use the [J-perm (aka L-perm, Alg.7)](https://www.speedsolving.com/wiki/index.php/PLL#J_Permutation_:_a), from the PLL patterns of the Fridrich method, since it's quicker than others and uses only `L`/`U`/`R` rotations.
+Here you can choose any pattern that swaps these 4 pieces, but i'm used to use the [J-perm (aka L-perm, Alg.7)](https://www.speedsolving.com/wiki/index.php/PLL#J_Permutation_:_a), from the PLL patterns of the Fridrich method, since it's quicker than others and uses only `L`/`U`/`R` rotations:
 > `L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-`
+
+![J-Perm](images/cube/small/j-perm.png)
 
 Note that if you like to use `DLF` as buffer instead of `DFR`, then you'll have to swap corners on the `L` face, mirroring the J-perm:
 > `R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+`
 
-To let this pattern solve the parity though, first you need to place these pieces in a J-perm position (the Setup move).
+To let this pattern solve the parity though, first you need to place these pieces in a J-perm position (the Setup move):
 > `U-,F2`
 
 To make things clearer, consider the full parity pattern as follows:
