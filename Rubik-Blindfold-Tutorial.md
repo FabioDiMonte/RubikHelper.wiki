@@ -312,16 +312,14 @@ Note: patterns for pieces `URF` and `DRB` don't have the usual format `Setup / R
 ## Exercises
 
 #### 1. The parity pattern
-The parity case involves these 4 pieces:
-
+The parity case involves these 4 pieces:  
 ![Parity](images/cube/small/parity.png)
 
 In order to better understand this case and its solving sequence, blindly execute this sequence on a solved cube:
 > `U-,F2,L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-,F2,U+`  
 
 Now your cube is in parity case, about 50% of solving processes.  
-There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.
-
+There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.  
 ![Parity](images/cube/small/parity-colors.png)
 
 Executing back that same sequence will restore the cube at its previous state, which should be the solved state.  
@@ -368,5 +366,35 @@ Cube states in sequence:
 | --- | --- | --- | --- |
 | ![Parity](images/cube/tiny/parity-colors.png) | ![N-Perm](images/cube/tiny/n-perm-colors.png) | ![N-Perm](images/cube/tiny/n-perm-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
+#### 2. The parity pattern on L face
+The parity case on `L` face involves these 4 pieces:  
+![Parity](images/cube/small/parity-l.png)
+
+The M2R2 method foresee the chance that the solver can use `DLF` as _corner buffer_ instead of `DFR`.  
+Solving the cube this way though, all corners patterns for the `R` face should be swapped with the corresponding piece pattern for the `L` face (and viceversa).  
+Furthermore, all corners patterns that perform permutations should also be _**mirrored**_.  
+eg.
+> `URF` must be swapped with `UFL` and mirrored:  
+> so that in this case:  
+> `URF` : `R' URU' RUR'U' L2 URU'R' UR'U' R `  
+> and  
+> `UFL` : `UL' FL'MU' L2 ULM'F' L'U' L2`
+
+Once that said, when the parity occurs during this case of solving process, the parity will be seen on `M` and `L` face.  
+![Parity L-face](images/cube/small/parity-l-colors.png)
+
+As you can imagine, the parity solving pattern should slightly change:
+> Setup : `(U'F2)m` : `U+,F2`  
+> J-perm : `(L'U2 LU L'U2 RU' LUR')m` : `R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+`  
+> so the full parity on L face is:  
+> `(U+,F2)` , `(R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+)` , `(F2,U-)`
+
+Like the Parity on `R` face, here is the solving pattern using the _N-Perm_ instead of _J-Perm_.
+> Setup : `(F2y)m` : `F2,y-`  
+> N-perm : `((L'UR' U2 LU'R)2 U)m` : `R+,U-,L+,U2,R-,U+,L-,R+,U-,L+,U2,R-,U+,L-,U-`  
+> so the full parity on L face with N-perm is:  
+> `(F2,y-)` , `(R+,U-,L+,U2,R-,U+,L-,R+,U-,L+,U2,R-,U+,L-,U-)` , `(y+,F2)`
+
 ## Credits
-All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
+All M2R2 patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).  
+All other patterns are taken from [PLL patterns](https://www.speedsolving.com/wiki/index.php/PLL).
