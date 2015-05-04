@@ -342,13 +342,13 @@ To let this pattern solve the parity though, first you need to place these piece
 > `U-,F2`
 
 To make things clearer, consider the full parity pattern as follows:
-> `U-,F2` + `L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-` + `F2,U+`
+> `(U-,F2)` , `(L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-)` , `(F2,U+)`
 
 Also note that another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki/index.php/PLL#N_Permutation_:_b) using this other Setup move:
-> `F2,y-`
+> `F2,y+`
 
 So that another parity solving pattern could be:
-> `F2,y-` + `L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+` + `y+,F2`
+> `(F2,y+)` , `(L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+)` , `(y-,F2)`
 
 ## Credits
 All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
