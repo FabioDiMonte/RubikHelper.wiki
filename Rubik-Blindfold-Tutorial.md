@@ -340,14 +340,14 @@ To make things clearer, consider the full parity pattern as follows:
 
 | pieces | name | RH | SM |
 | --- | --- | --- | --- | --- |
-| ![J-Perm](images/cube/tiny/j-perm.png) | _J-Perm_ | `(L'U2) LU (L'U2) (RU') L (RU')i` | `L'U2 LU L'U2 RU' LUR'` |
+| ![J-Perm-a](images/cube/tiny/j-perm_a.png) | _J-Perm_ | `(L'U2) LU (L'U2) (RU') L (RU')i` | `L'U2 LU L'U2 RU' LUR'` |
 | ![Parity](images/cube/tiny/parity.png) | _Parity_ | `(U'F2) [PTJ] (U'F2)i` | `U'F2 L'U2 LU L'U2 RU' LUR' F2U` |
 
 Cube states in sequence:
 
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
-| ![Parity](images/cube/tiny/parity-colors.png) | ![J-Perm](images/cube/tiny/j-perm-colors.png) | ![J-Perm](images/cube/tiny/j-perm-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
+| ![Parity](images/cube/tiny/parity-colors.png) | ![J-Perm-a before](images/cube/tiny/j-perm_a-colors.png) | ![J-Perm-a after](images/cube/tiny/j-perm_a-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
 Also note that another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki/index.php/PLL#N_Permutation_:_b) using this other Setup move:
 > `F2,y+`
@@ -357,14 +357,14 @@ So that another parity solving pattern could be:
 
 | pieces | name | RH | SM |
 | --- | --- | --- | --- | --- |
-| ![N-Perm](images/cube/tiny/n-perm.png) | _N-Perm_ | `((L'UR') U2 (L'UR')')2 U` | `L'UR' U2 LU'R L'UR' U2 LU'R U` |
+| ![N-Perm-b](images/cube/tiny/n-perm_b.png) | _N-Perm_ | `((L'UR') U2 (L'UR')')2 U` | `L'UR' U2 LU'R L'UR' U2 LU'R U` |
 | ![Parity](images/cube/tiny/parity.png) | _Parity_ | `(F2y) [PTN] (F2y)i` | `F2y L'UR' U2 LU'R L'UR' U2 LU'R U y'F2` |
 
 Cube states in sequence:
 
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
-| ![Parity](images/cube/tiny/parity-colors.png) | ![N-Perm](images/cube/tiny/n-perm-colors.png) | ![N-Perm](images/cube/tiny/n-perm-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
+| ![Parity](images/cube/tiny/parity-colors.png) | ![N-Perm-b before](images/cube/tiny/n-perm_b-colors.png) | ![N-Perm-b after](images/cube/tiny/n-perm_b-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
 #### 2. The parity pattern on L face
 The parity case on `L` face involves these 4 pieces:  
@@ -383,17 +383,41 @@ eg.
 Once that said, when the parity occurs during this case of solving process, the parity will be seen on `M` and `L` face.  
 ![Parity L-face](images/cube/small/parity-l-colors.png)
 
-As you can imagine, the parity solving pattern should slightly change:
+As you can imagine, the parity solving pattern should slightly change, given that now the involved pieces are arranged as follows:  
+![J-Perm-b](images/cube/small/j-perm_b.png)
 > Setup : `(U'F2)m` : `U+,F2`  
 > J-perm : `(L'U2 LU L'U2 RU' LUR')m` : `R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+`  
 > so the full parity on L face is:  
 > `(U+,F2)` , `(R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+)` , `(F2,U-)`
 
-Like the Parity on `R` face, here is the solving pattern using the _N-Perm_ instead of _J-Perm_.
+| pieces | name | RH | SM |
+| --- | --- | --- | --- | --- |
+| ![J-Perm-b](images/cube/tiny/j-perm_b.png) | _J-Perm_ | `((L'U2) LU (L'U2) (RU') L (RU')i)m` | `RU2 R'U' RU2 L'U R'U'L` |
+| ![Parity](images/cube/tiny/parity-l.png) | _Parity_ | `((U'F2) [PTJ] (U'F2)i)m` | `UF2 RU2 R'U' RU2 L'U R'U'L F2U-` |
+
+Cube states in sequence:
+
+| parity | setup | permutation | unsetup |
+| --- | --- | --- | --- |
+| ![Parity](images/cube/tiny/parity-l-colors.png) | ![J-Perm-b before](images/cube/tiny/j-perm_b-colors.png) | ![J-Perm-b after](images/cube/tiny/j-perm_b-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
+
+Like the Parity on `R` face, here is the solving pattern using the _N-Perm_ instead of _J-Perm_:
+![J-Perm-a](images/cube/small/n-perm_b.png)
 > Setup : `(F2y)m` : `F2,y-`  
 > N-perm : `((L'UR' U2 LU'R)2 U)m` : `R+,U-,L+,U2,R-,U+,L-,R+,U-,L+,U2,R-,U+,L-,U-`  
 > so the full parity on L face with N-perm is:  
 > `(F2,y-)` , `(R+,U-,L+,U2,R-,U+,L-,R+,U-,L+,U2,R-,U+,L-,U-)` , `(y+,F2)`
+
+| pieces | name | RH | SM |
+| --- | --- | --- | --- | --- |
+| ![N-Perm-a](images/cube/tiny/n-perm_a.png) | _N-Perm_ | `(((L'UR') U2 (L'UR')')2 U)m` | `RU'L U2 R'UL' RU'L U2 R'UL' U'` |
+| ![Parity](images/cube/tiny/parity-l.png) | _Parity_ | `((F2y) [PTN] (F2y)i)m` | `F2y' RU'L U2 R'UL' RU'L U2 R'UL' U' yF2` |
+
+Cube states in sequence:
+
+| parity | setup | permutation | unsetup |
+| --- | --- | --- | --- |
+| ![Parity](images/cube/tiny/parity-l-colors.png) | ![N-Perm-a before](images/cube/tiny/n-perm_a-colors.png) | ![N-Perm-a after](images/cube/tiny/n-perm_a-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
 ## Credits
 All M2R2 patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).  
