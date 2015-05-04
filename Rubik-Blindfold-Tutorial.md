@@ -309,18 +309,6 @@ Note: patterns for pieces `URF` and `DRB` don't have the usual format `Setup / R
     - J-perm:  `L'U2 LU L'U2 RU' LUR'`
     - UnSetup: `F2U`
 
-The Parity case and the cube after the Parity Setup (`U'F2`)
-
-| Parity | J-perm |
-| --- | --- |
-| ![Parity](images/cube/small/parity-colors.png) | ![J-perm](images/cube/small/j-perm-colors.png) |
-
-The Parity and J-perm involved pieces
-
-| Parity | J-perm |
-| --- | --- |
-| ![Parity](images/cube/small/parity.png) | ![J-perm](images/cube/small/j-perm.png) |
-
 ## Exercises
 
 #### 1. The parity pattern
