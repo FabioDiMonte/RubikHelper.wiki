@@ -328,15 +328,18 @@ At cube solved, blindly execute this sequence:
 > `U-,F2,L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-,F2,U+`  
 
 Now your cube is in parity case, about 50% of solving processes.  
-There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.
+There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.  
 
 Executing back that same sequence will restore the cube at its previous state, which should be the solved state.  
 It's composed by a Setup move (will call it `[S]`), the `J-perm` and then the relative Unsetup.  
 Something like:
 > `[S] [J-perm] [S']`
 
-Note that you can choose any pattern that swaps these 4 pieces, but i'm used to use the [J-perm (aka L-perm, Alg.7)](https://www.speedsolving.com/wiki/index.php/PLL#J_Permutation_:_a), from the PLL patterns of the Fridrich method, since it's quicker than others and uses only `L`/`U`/`R` rotations.
+Here you can choose any pattern that swaps these 4 pieces, but i'm used to use the [J-perm (aka L-perm, Alg.7)](https://www.speedsolving.com/wiki/index.php/PLL#J_Permutation_:_a), from the PLL patterns of the Fridrich method, since it's quicker than others and uses only `L`/`U`/`R` rotations.
 > `L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-`
+
+Note that if you like to use `DLF` as buffer instead of `DFR`, then you'll have to swap corners on the `L` face, mirroring the J-perm:
+> `R+,U2,R-,U-,R+,U2,L-,U+,R-,U-,L+`
 
 To let this pattern solve the parity though, first you need to place these pieces in a J-perm position (the Setup move).
 > `U-,F2`
@@ -344,11 +347,29 @@ To let this pattern solve the parity though, first you need to place these piece
 To make things clearer, consider the full parity pattern as follows:
 > `(U-,F2)` , `(L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-)` , `(F2,U+)`
 
+| pieces | name | RH short | RH full | SM |
+| --- | --- | --- | --- |
+| ![J-Perm](images/cube/tiny/j-perm.png) | _J-Perm_ | `[ptj]` | `(L'U2) LU (L'U2) (RU') L (RU')i` | `L'U2 LU L'U2 RU' LUR'` |
+| ![Parity](images/cube/tiny/parity.png) | _Parity_ | `[par]` | `(U'F2) [PTJ] (U'F2)i` | `U'F2 L'U2 LU L'U2 RU' LUR' F2U` |
+
+| parity | setup | permutation | unsetup |
+| --- | --- | --- | --- |
+| ![Parity](images/cube/tiny/parity-color.png) | [J-Perm](images/cube/tiny/j-perm-color.png) | [J-Perm](images/cube/tiny/j-perm-color-2.png) | ![Cube colors](images/cube/small/cube-colors.png) |
+
 Also note that another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki/index.php/PLL#N_Permutation_:_b) using this other Setup move:
 > `F2,y+`
 
 So that another parity solving pattern could be:
 > `(F2,y+)` , `(L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+)` , `(y-,F2)`
+
+| pieces | name | RH short | RH full | SM |
+| --- | --- | --- | --- |
+| ![N-Perm](images/cube/tiny/n-perm.png) | _N-Perm_ | `[ptn]` | `((L'UR') U2 (L'UR')')2 U` | `L'UR' U2 LU'R L'UR' U2 LU'R U` |
+| ![Parity](images/cube/tiny/parity.png) | _Parity_ | `[prn]` | `(F2y) [PTN] (F2y)i` | `F2y L'UR' U2 LU'R L'UR' U2 LU'R U y'F2` |
+
+| parity | setup | permutation | unsetup |
+| --- | --- | --- | --- |
+| ![Parity](images/cube/tiny/parity-color.png) | [N-Perm](images/cube/tiny/n-perm-color.png) | [N-Perm](images/cube/tiny/n-perm-color-2.png) | ![Cube colors](images/cube/small/cube-colors.png) |
 
 ## Credits
 All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
