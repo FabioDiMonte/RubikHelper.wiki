@@ -429,6 +429,18 @@ Cube states in sequence:
 | --- | --- | --- | --- |
 | ![Parity](images/cube/tiny/parity-l-colors.png) | ![N-Perm-a before](images/cube/tiny/n-perm_a-colors.png) | ![N-Perm-a after](images/cube/tiny/n-perm_a-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
+#### 3. Edges couples permutation
+Using the M2R2 method, either for edges and for corners (except for M-edges), the full permutation pattern include a 180° rotation (for `M` or `R` layers).  
+This means that starting from a solved cube, if you perform a single permutation pattern you won't have the cube unscrambled unless you'll perform a second permutation pattern of the same type (edge or corner).
+> eg. performing this pattern:  
+> `[RF]` : `x U'R2U M2 U'R2U x'`  
+> you'll see the `M` layer rotated half way around.  
+![RF](images/cube/tiny/ex_rf.png)
+> So, to have the rest of the cube unscrambled, you'll need a second permutation:  
+> `[FL]` : `U'L'U M2 U'LU`  
+> Now all the cube is 'solved', except for pieces `FR`, `FL` and _buffer_ (`DF`).
+![RF-FL](images/cube/tiny/ex_rf-fl.png)
+
 ## Credits
 All M2R2 patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).  
 All other patterns are taken from [PLL patterns](https://www.speedsolving.com/wiki/index.php/PLL).
