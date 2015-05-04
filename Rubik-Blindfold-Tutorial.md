@@ -328,23 +328,27 @@ At cube solved, blindly execute this sequence:
 > `U-,F2,L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-,F2,U+`  
 
 Now your cube is in parity case, about 50% of solving processes.  
-There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.  
-Now you can choose any pattern you know that swaps these 4 pieces, but i'm used to use the [J-perm (aka L-perm Alg.7)](https://www.speedsolving.com/wiki/index.php/PLL#J_Permutation_:_a), from the PLL patterns of the Fridrich method.
+There are 2 edges and 2 corners (buffers and their opposites) that seems that cannot be placed correctly.
+
+Executing back that same sequence will restore the cube at its previous state, which should be the solved state.  
+It's composed by a Setup move (will call it `[S]`), the `J-perm` and then the relative Unsetup.  
+Something like:
+> `[S] [J-perm] [S']`
+
+Note that you can choose any pattern that swaps these 4 pieces, but i'm used to use the [J-perm (aka L-perm, Alg.7)](https://www.speedsolving.com/wiki/index.php/PLL#J_Permutation_:_a), from the PLL patterns of the Fridrich method, since it's quicker than others and uses only `L`/`U`/`R` rotations.
 > `L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-`
 
-To let this pattern solve the parity though, first you need to place these pieces in a J-perm position and then execute it.  
-ie:
+To let this pattern solve the parity though, first you need to place these pieces in a J-perm position (the Setup move).
 > `U-,F2`
 
-Consider this as _Setup move_, then execute the J-perm and do the Unsetup (`F2,U+`).
+To make things clearer, consider the full parity pattern as follows:
+> `U-,F2` + `L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-` + `F2,U+`
 
-Another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki/index.php/PLL#N_Permutation_:_b) using this other Setup move:
+Also note that another suitable pattern could be the [N-perm](https://www.speedsolving.com/wiki/index.php/PLL#N_Permutation_:_b) using this other Setup move:
 > `F2,y-`
 
 So that another parity solving pattern could be:
-> `F2,y-,L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+,y+,F2`
-
-But i never tried it! :)
+> `F2,y-` + `L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+` + `y+,F2`
 
 ## Credits
 All patterns are taken from [Stefan Pochmann's M2R2 method](http://www.stefan-pochmann.info/spocc/blindsolving/M2R2/).
