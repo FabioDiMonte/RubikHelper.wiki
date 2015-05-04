@@ -348,9 +348,11 @@ To make things clearer, consider the full parity pattern as follows:
 > `(U-,F2)` , `(L-,U2,L+,U+,L-,U2,R+,U-,L+,U+,R-)` , `(F2,U+)`
 
 | pieces | name | RH short | RH full | SM |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | ![J-Perm](images/cube/tiny/j-perm.png) | _J-Perm_ | `[ptj]` | `(L'U2) LU (L'U2) (RU') L (RU')i` | `L'U2 LU L'U2 RU' LUR'` |
 | ![Parity](images/cube/tiny/parity.png) | _Parity_ | `[par]` | `(U'F2) [PTJ] (U'F2)i` | `U'F2 L'U2 LU L'U2 RU' LUR' F2U` |
+
+Cube states in sequence:
 
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
@@ -363,9 +365,11 @@ So that another parity solving pattern could be:
 > `(F2,y+)` , `(L-,U+,R-,U2,L+,U-,R+,L-,U+,R-,U2,L+,U-,R+,U+)` , `(y-,F2)`
 
 | pieces | name | RH short | RH full | SM |
-| --- | --- | --- | --- |
+| --- | --- | --- | --- | --- |
 | ![N-Perm](images/cube/tiny/n-perm.png) | _N-Perm_ | `[ptn]` | `((L'UR') U2 (L'UR')')2 U` | `L'UR' U2 LU'R L'UR' U2 LU'R U` |
 | ![Parity](images/cube/tiny/parity.png) | _Parity_ | `[prn]` | `(F2y) [PTN] (F2y)i` | `F2y L'UR' U2 LU'R L'UR' U2 LU'R U y'F2` |
+
+Cube states in sequence:
 
 | parity | setup | permutation | unsetup |
 | --- | --- | --- | --- |
