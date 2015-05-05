@@ -425,7 +425,7 @@ Cube states in sequence:
 | --- | --- | --- | --- |
 | ![Parity](images/cube/tiny/parity-l-colors.png) | ![J-Perm-b before](images/cube/tiny/j-perm_b-colors.png) | ![J-Perm-b after](images/cube/tiny/j-perm_b-colors-2.png) | ![Cube colors](images/cube/tiny/cube-colors.png) |
 
-Like the Parity on `R` face, here is the solving pattern using the _N-Perm_ instead of _J-Perm_:
+Like the Parity on `R` face, here is the solving pattern using the _N-Perm_ instead of _J-Perm_:  
 ![J-Perm-a](images/cube/small/n-perm_b.png)
 > Setup : `(F2y)m` : `F2,y-`  
 > N-perm : `((L'UR' U2 LU'R)2 U)m` : `R+,U-,L+,U2,R-,U+,L-,R+,U-,L+,U2,R-,U+,L-,U-`  
